@@ -1,5 +1,4 @@
-<meta name="branzycraft" content="width-device-width, initial-scale=1.0">
-<div class="LEFT BOX">
+
   <a href="https://ibb.co/qXxXxKR"><img src="https://i.ibb.co/sktktnF/Untitled145-20261201205637.png" alt="poop" align="left" width="40%"></a>
 </div>
   <div align="center"><details>
