@@ -3,7 +3,7 @@
   <a href="https://ibb.co/qXxXxKR"><img src="https://i.ibb.co/sktktnF/Untitled145-20261201205637.png" alt="poop" align="left" width="40%"></a>
 </div>
   <div align="center"><details>
-          <summary>${\textsf{\color{#ffb3ba}click}}$${\textsf{\color{#ffdfba}4}}$${\textsf{\color{#ffffba}oomfs}}$</summary>
+          <summary>${\textsf{\color{#ffb3ba}click}}$ ${\textsf{\color{#ffdfba}4}}$ ${\textsf{\color{#ffffba}oomfs}}$</summary>
  <a href="https://github.com/juntality">@juntality</a> &nbsp;
    <br>
     <a href="https://github.com/TheBackspaces"><sub>@thebackspaces</a> 
