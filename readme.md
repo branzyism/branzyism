@@ -15,10 +15,10 @@
         <i> all my oomfs so cool </i>
         </td>
         </details>
-             " $\text{\color{#ca84b2} pucker}$ $\text{\color{#ca84c2} up}$ $\text{\color{#ca84d2} butter}$ $\text{\color{#ca84e2} cup !}$  "
+             " $\text{\color{#ca84b2}pucker}$ $\text{\color{#ca84c2}up}$ $\text{\color{#ca84d2}butter}$ $\text{\color{#ca84e2}cup !}$  "
 
           
 ![](https://komarev.com/ghpvc/?username=branzyism&color=bfe485&label=clownzy)
 
    
-  " ${\textsf{\color{#ffa485} m}}$${\textsf{\color{#efb485} w}}$${\textsf{\color{#dfc485} a}}$${\textsf{\color{#cfd485} h!}}$ "
+  " ${\textsf{\color{#ffa485}m}}$${\textsf{\color{#efb485}w}}$${\textsf{\color{#dfc485}a}}$${\textsf{\color{#cfd485}h!}}$ "
