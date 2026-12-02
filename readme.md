@@ -15,7 +15,7 @@
         <i> all my oomfs so cool </i>
         </td>
         </details>
-             " ${\textsf{\color{#811587} pucker}}$ ${\textsf{\color{#8607a7} up}}$ ${\textsf{\color{#8d00cc} butter}}$${\textsf{\color{#9a50e4} cup!}}$ "
+             " $\text{\color{#811587} pucker}$ $\text{\color{#8607a7} up}$ $\text{\color{#8d00cc} butter}$ $\text{\color{#9a50e4} cup !}$  "
 
           
 ![](https://komarev.com/ghpvc/?username=branzyism&color=ffb3ba&label=clownzy)
